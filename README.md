@@ -1,6 +1,6 @@
-# Hi, I'm Anmolpreet Singh
+<h1 align="left">Hi, I'm Anmolpreet Singh</h1>
 
-### Software Engineer | Salesforce (Communications Cloud) | Full-Stack MERN | GenAI / RAG
+<h3 align="left">Software Engineer | Salesforce (Communications Cloud) | Full-Stack MERN | GenAI / RAG</h3>
 
 - 🔭 I'm currently working as **Salesforce Developer at Accenture (OmniScripts, FlexCards, Integration Procedures, LWC)**
 
