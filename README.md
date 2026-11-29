@@ -2,11 +2,11 @@
 
 ### Software Engineer | Salesforce (Communications Cloud) | Full-Stack MERN | GenAI / RAG
 
-- 🔭 I'm currently working as **[Salesforce Developer at Accenture (OmniScripts, FlexCards, Integration Procedures, LWC)](https://github.com/anmolpurba)**
+- 🔭 I'm currently working as **Salesforce Developer at Accenture (OmniScripts, FlexCards, Integration Procedures, LWC)**
 
 - 🌱 I'm currently learning **RAG (Retrieval-Augmented Generation): building a PDF Question Answering app with embeddings and vector search on MongoDB Atlas**
 
-- 👯 I'm looking to collaborate on **[full-stack MERN and AI/LLM projects](https://github.com/anmolpurba)**
+- 👯 I'm looking to collaborate on **full-stack MERN and AI/LLM projects**
 
 - 💬 Ask me about **Salesforce Communications Cloud, React, Node.js, REST/SOAP APIs, RAG**
 
